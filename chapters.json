@@ -1,0 +1,57 @@
+[
+  {
+    "file": "README.md",
+    "title": "Introduction to HOL",
+    "part": "Start"
+  },
+  {
+    "file": "CHAPTERS.md",
+    "title": "Study index",
+    "part": "Start"
+  },
+  {
+    "file": "part1.md",
+    "title": "Part I · First steps and worked reasoning",
+    "part": "Verified Part I"
+  },
+  {
+    "file": "part2.md",
+    "title": "Part II · Programming the proof process in ML",
+    "part": "Verified Part II"
+  },
+  {
+    "file": "part3.md",
+    "title": "Part III · The logic and its foundations",
+    "part": "Verified Part III"
+  },
+  {
+    "file": "part4.md",
+    "title": "Part IV · Representing logic in the system",
+    "part": "Verified Part IV"
+  },
+  {
+    "file": "part5.md",
+    "title": "Part V · Constructing theorem proofs",
+    "part": "Verified Part V"
+  },
+  {
+    "file": "appendix-a.md",
+    "title": "Appendix A · Working reference notes",
+    "part": "Verified appendices"
+  },
+  {
+    "file": "appendix-b.md",
+    "title": "Appendix B · Libraries and reusable verification",
+    "part": "Verified appendices"
+  },
+  {
+    "file": "examples.md",
+    "title": "Python, Rust, and native HOL4 examples",
+    "part": "Practice"
+  },
+  {
+    "file": "REFERENCES.md",
+    "title": "Sources and edition boundaries",
+    "part": "Practice"
+  }
+]
